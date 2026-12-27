@@ -1,13 +1,16 @@
-<!DOCTYPE html>
+<!doctype html>
+<html lang="en">
 <head>
-  <meta name="title" content="PlaySafe Video">
-  <meta name="description" content="Play Safe is an iOS app for parents to safely manage the YouTube videos their kids watch. Easily approve channels, create profiles, and ensure age-appropriate content. Give your kids a safe, fun viewing experience with Play Safe!">
-  <meta name="keywords" content="PlaySafe">
-  <meta name="robots" content="index, follow">
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta name="language" content="English">
-  <meta name="revisit-after" content="30 days">
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PlaySafe Video · You choose. They explore.</title>
+  <meta name="description" content="Give each child a video library of their own, built from the YouTube channels you approve. Get PlaySafe for iPhone and iPad.">
+  <link rel="canonical" href="https://playsafe.video/">
+  <link rel="icon" type="image/png" href="/images/favicon.png">
+  <link rel="apple-touch-icon" href="/images/favicon.png">
+  <link rel="preload" href="/fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/welcome.css">
+  <script type="module" src="/welcome.js"></script>
 
   <!-- Google Tag Manager -->
   <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
@@ -16,9 +19,6 @@
   'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
   })(window,document,'script','dataLayer','GTM-KV2WZ6S7');</script>
   <!-- End Google Tag Manager -->
-
-  <link rel="icon" type="image/x-icon" href="/images/favicon.png">
-  <link rel="stylesheet" type="text/css" href="/main.css" />
 
   <!-- Meta Pixel Code -->
   <script>
@@ -33,34 +33,112 @@
   fbq('init', '4001697150118529');
   fbq('track', 'PageView');
   </script>
+  <!-- End Meta Pixel Code -->
+</head>
+<body>
   <noscript><img height="1" width="1" style="display:none"
   src="https://www.facebook.com/tr?id=4001697150118529&ev=PageView&noscript=1"
   /></noscript>
-  <!-- End Meta Pixel Code -->
-</head>
-<body class="bg">
-
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-KV2WZ6S7"
   height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 
-  <div class="column">
-    <section class="page home-image-stack">
-      <a href="/">
-        <img src="/images/logo.png" alt="PlaySafe"/>
-      </a>
-      <img src="/images/parent.png" alt="Parent moderating YouTube content" />
-      <a href="/app-store" class="app-store-button">
-        <img src="/images/apple-button.png" alt="App Store"/>
-      </a>
-      <nav>
-        <ul>
-          <li><a href="/privacy">Privacy Policy</a></li>
-          <li><a href="/terms">Terms of Service</a></li>
-          <li><a href="/support">FAQ</a></li>
-        </ul>
-      </nav>
-    </section>
+  <div class="scene" aria-hidden="true">
+    <picture>
+      <source srcset="/images/lagoon-dark.webp" media="(prefers-color-scheme: dark)">
+      <img src="/images/lagoon-light.webp" width="1170" height="1530" alt="" fetchpriority="high">
+    </picture>
+    <svg class="wave-side" viewBox="0 0 80 800" preserveAspectRatio="none">
+      <path d="M32 0Q-24 174 26 389T16 800H80V0Z"/>
+    </svg>
+    <svg class="wave-base" viewBox="0 0 390 40" preserveAspectRatio="none">
+      <path d="M-1 10Q79 41 192 16T391 19V41H-1Z"/>
+    </svg>
   </div>
+
+  <header>
+    <img class="wordmark" src="/images/playsafe.svg" width="846" height="190" alt="PlaySafe">
+    <nav aria-label="Main">
+      <a href="/support">Support</a>
+      <button class="round theme" type="button" aria-label="Night mode" hidden>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20.8 14A9 9 0 0 1 10 3.2 9 9 0 1 0 20.8 14Z"/>
+          <path d="M17 3v5m-2.5-2.5h5"/>
+        </svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
+        </svg>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <h1>You choose.<br>
+      <span>They <span class="highlight">explore.<svg viewBox="0 0 260 20" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M2 14Q101-9 247 7Q265 9 255 14Q157 3 10 19Q-2 20 2 14Z"/>
+      </svg></span></span>
+    </h1>
+    <p>Give each child a video library of their own, built from the YouTube channels you approve.</p>
+    <div class="actions">
+      <a class="store" href="/app-store"><img src="/images/apple-button.png" alt="Download on the App Store" width="512" height="171"></a>
+      <a class="tour" href="/support">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5Q6 3 6 7V17Q6 21 9 19L19 13.8Q22 12 19 10.2Z"/></svg>
+        How it works
+      </a>
+    </div>
+    <div class="platform">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="2" y="2" width="14" height="19" rx="2.5"/>
+        <path d="M7 18h4M19.5 18h.01"/>
+        <rect x="15" y="7.5" width="8" height="14" rx="1.8"/>
+      </svg>
+      Free to start on iPhone and iPad
+    </div>
+  </main>
+
+  <footer>
+    <small>© 2026 Worthy Software LLC</small>
+    <nav aria-label="Legal"><a href="/privacy">Privacy</a><a href="/terms">Terms</a></nav>
+  </footer>
+
+  <dialog aria-label="How PlaySafe works">
+    <form method="dialog">
+      <button class="round" aria-label="Close" autofocus>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg>
+      </button>
+    </form>
+    <div aria-live="polite" aria-atomic="true">
+      <section>
+        <img src="/images/family.webp" width="1206" height="2622" loading="lazy" alt="Two child profiles in the Family tab">
+        <div>
+          <p class="step">1 of 3</p>
+          <h2>Start with a profile</h2>
+          <p>Sign in with Apple and pick a nickname and avatar for each child. Children don’t need their own accounts.</p>
+        </div>
+      </section>
+      <section hidden>
+        <img src="/images/channel-access.webp" width="1206" height="2622" loading="lazy" alt="A parent choosing who can watch a channel">
+        <div>
+          <p class="step">2 of 3</p>
+          <h2>Pick their channels</h2>
+          <p>Find a YouTube channel and choose who can watch it. New uploads are included. You can block individual videos, too.</p>
+        </div>
+      </section>
+      <section hidden>
+        <img src="/images/child-library.webp" width="1206" height="2622" loading="lazy" alt="A child’s library with approved channels and videos">
+        <div>
+          <p class="step">3 of 3</p>
+          <h2>Hand it over</h2>
+          <p>Connect your child’s iPhone or iPad with a short code. They can browse and search their library, or ask you to add a channel.</p>
+        </div>
+      </section>
+    </div>
+    <div class="controls">
+      <button type="button" class="back">Back</button>
+      <button type="button" class="next">Next</button>
+    </div>
+  </dialog>
 </body>
+</html>
